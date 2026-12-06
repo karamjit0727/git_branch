@@ -1,10 +1,6 @@
 ---
 title: "git_00"
-<<<<<<< HEAD
 author: "Karamjit Singh"
-=======
-author: "Karajit Singh"
->>>>>>> v3
 date: "12/4/2026"
 output: html_document
 ---
@@ -41,3 +37,13 @@ The sun was shining on the sea,
       
 ## Last Verse
 <!--Put a short poem of your choice 8-20 lines,here!-->
+
+“I want to see you.  
+Know your voice. Recognize you when you  
+first come ’round the corner. Sense your scent when I come  
+into a room you’ve just left. Know the lift of your heel,  
+the glide of your foot. Become familiar with the way  
+you purse your lips  
+then let them part,  
+just the slightest bit,  
+when I lean in to your space  
