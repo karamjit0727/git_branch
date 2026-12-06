@@ -1,6 +1,10 @@
 ---
 title: "git_00"
+<<<<<<< HEAD
 author: "Karamjit Singh"
+=======
+author: "Karajit Singh"
+>>>>>>> v3
 date: "12/4/2026"
 output: html_document
 ---
@@ -32,6 +36,8 @@ He says that leaves are old and that for flowers
 
 ## Third Verse
 <!--Put the first two verses of The Walrus and the Carpenter here!-->
-
+The sun was shining on the sea,  
+      Shining with all his might  
+      
 ## Last Verse
 <!--Put a short poem of your choice 8-20 lines,here!-->
